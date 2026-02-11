@@ -53,8 +53,8 @@ copy config.example.json config.json
 
 ```json
 {
-  "email": "woogi@gmail.com",          ← 본인 Gmail 주소
-  "app_password": "abcd efgh ijkl mnop", ← 1단계에서 생성한 앱 비밀번호
+  "email": "gmail@gmail.com",          ← 본인 Gmail 주소
+  "app_password": "xxxx xxxx xxxx xxxx", ← 1단계에서 생성한 앱 비밀번호
 
   "check_interval": 30,                 ← 이메일 확인 간격(초)
   "trigger_tag": "[claude]",             ← 이메일 제목 트리거 태그
@@ -62,7 +62,7 @@ copy config.example.json config.json
   "claude_timeout": 300,                 ← 최대 실행 시간(초)
 
   "allowed_senders": [                   ← 허용할 발신자 (빈 배열 = 모두 허용)
-    "woogi@gmail.com",
+    "gmail@gmail.com",
     "team@nepes.co.kr"
   ]
 }
